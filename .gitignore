@@ -1,0 +1,6 @@
+﻿vedios/
+videos/
+__pycache__/
+venv/
+.env
+models/best.pt
